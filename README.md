@@ -17,7 +17,7 @@ Quality control, integration and annotation of nine downsampled 10x Chromium sam
 | `results/label_summary.csv` | Cells, samples, studies, doublet % and uncertain-label % per cell type |
 | `results/celltype_by_dataset.csv` | Cell counts per cell type and study |
 | `results/sessionInfo.txt` | R session and package versions used for the rendered results |
-| `results/endometrium_integrated_seurat.rds` | Final Seurat v5 object (in the repo or as a release asset, depending on size) |
+| `results/endometrium_integrated_seurat.rds` | Not in the repo (272 MB). Created in `results/` when `analysis.Rmd` is rendered with the raw data |
 
 Input data are not included. Place `matrices.tar` and `sample_metadata.tsv` in the project folder before running (see below).
 
