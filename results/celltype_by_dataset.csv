@@ -1,0 +1,13 @@
+celltype,GarciaAlonso,Huang,Wang
+Stromal (MMP11+ SFRP4+),1525,1687,495
+"Stromal (decidualizing, DKK1+)",528,596,849
+Epithelial (IHH+ MMP26+),463,444,750
+"Epithelial (secretory, PAEP+)",71,500,458
+Ciliated epithelial,43,17,114
+Endothelial,137,366,66
+Perivascular,168,214,30
+T cells,50,326,253
+NK / uNK,210,219,164
+Myeloid,77,59,41
+Cycling Perivascular,1,0,0
+Cycling Stromal,143,136,20

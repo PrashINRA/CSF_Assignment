@@ -1,0 +1,13 @@
+embedding,lineage,n_cells,mix_sample,mix_dataset,mix_phase
+unintegrated,Ciliated,175,0.59,0.69,0.68
+unintegrated,Endothelial,570,0.45,0.67,0.78
+unintegrated,Epithelial,2682,0.14,0.37,0.5
+unintegrated,Immune,1401,0.3,0.52,0.72
+unintegrated,Perivascular,434,0.41,0.7,0.79
+unintegrated,Stromal,5958,0.14,0.35,0.52
+harmony_dataset,Ciliated,175,0.67,0.92,0.89
+harmony_dataset,Endothelial,570,0.53,0.83,0.8
+harmony_dataset,Epithelial,2682,0.18,0.45,0.5
+harmony_dataset,Immune,1401,0.39,0.71,0.72
+harmony_dataset,Perivascular,434,0.47,0.82,0.79
+harmony_dataset,Stromal,5958,0.27,0.66,0.52

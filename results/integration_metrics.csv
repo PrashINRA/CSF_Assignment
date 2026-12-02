@@ -1,0 +1,3 @@
+embedding,iLISI_sample_norm,iLISI_dataset_norm,cLISI_frac_mixed,ctrl_secMid_stroma
+unintegrated,0.004,0.005,0.021,0.526
+harmony_dataset,0.119,0.376,0.024,0.916

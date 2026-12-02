@@ -1,0 +1,13 @@
+celltype_major,celltype,n_cells,n_samples,n_datasets,pct_doublet,pct_uncertain
+Stromal,Stromal (MMP11+ SFRP4+),3707,8,3,5.1,10.9
+Stromal,"Stromal (decidualizing, DKK1+)",1973,7,3,4.3,5.5
+Stromal,Cycling Stromal,299,7,3,9.4,17.7
+Perivascular,Perivascular,412,9,3,5.8,19.7
+Perivascular,Cycling Perivascular,1,1,1,0,0
+Endothelial,Endothelial,569,9,3,2.6,7.2
+Epithelial,Epithelial (IHH+ MMP26+),1657,8,3,4.6,5.2
+Epithelial,"Epithelial (secretory, PAEP+)",1029,4,3,4.4,5.8
+Ciliated,Ciliated epithelial,174,8,3,7.5,15.5
+Immune,T cells,629,9,3,0,4.3
+Immune,NK / uNK,593,9,3,0.7,12.5
+Immune,Myeloid,177,9,3,4.5,14.1

@@ -1,0 +1,10 @@
+sample_id,dataset,phase,n_input,fail_genes,fail_mt,low_cx_kept,n_kept,pct_kept
+S01,Huang,Secretory,1558,32,24,29,1518,97.4
+S02,Huang,Proliferative,1566,36,24,6,1519,97
+S03,Huang,Proliferative,1566,33,21,10,1527,97.5
+S04,Wang,Secretory,1025,26,14,0,993,96.9
+S05,Wang,Secretory,1562,51,24,0,1499,96
+S06,Wang,Proliferative,783,34,6,3,748,95.5
+S07,GarciaAlonso,Proliferative,1557,37,16,0,1517,97.4
+S08,GarciaAlonso,Proliferative,1198,18,34,6,1159,96.7
+S09,GarciaAlonso,Secretory,774,24,21,1,740,95.6
